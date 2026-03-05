@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+pymongo
+redis
+apscheduler
+pytz
+python-dotenv
+websockets
+croniter
+python-multipart
+pandas
+openpyxl
